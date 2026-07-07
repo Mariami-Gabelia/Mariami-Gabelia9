@@ -1,0 +1,39 @@
+.grid-container {
+  display: grid;
+  height: 100vh;
+  gap: 10px;
+  padding: 10px;
+  background-color: #00008b; /* Navy blue */
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas: 
+    "lorem culpa officia officia"
+    "lorem mollit mollit fugiat"
+    "exercitation magna laboris fugiat"
+    "ullamco ullamco laboris consectetur"
+    "pariatur dolore dolore excepteur";
+}
+
+
+.lorem { grid-area: lorem; }
+.culpa { grid-area: culpa; }
+.officia { grid-area: officia; }
+.mollit { grid-area: mollit; }
+.exercitation { grid-area: exercitation; }
+.magna { grid-area: magna; }
+.laboris { grid-area: laboris; }
+.fugiat { grid-area: fugiat; }
+.ullamco { grid-area: ullamco; }
+.pariatur { grid-area: pariatur; }
+.dolore { grid-area: dolore; }
+.consectetur { grid-area: consectetur; }
+.excepteur { grid-area: excepteur; }
+
+.item {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #00008b;
+  font-weight: bold;
+}
